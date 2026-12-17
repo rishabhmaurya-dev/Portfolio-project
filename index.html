@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rishabh Maurya | Full-Stack Web Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">rishabh.<span>dev</span></a>
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home / Hero -->
+      <section id="home" class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow">Surat, Gujarat · Open to Internships</p>
+          <h1>Hi, I'm Rishabh Maurya.</h1>
+          <p class="hero-sub">
+            Final-year BCA student building full-stack web apps with the MERN
+            stack, Next.js, and Laravel. I care about clean architecture, solid
+            auth flows, and interfaces that stay fast on modest hardware.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                I'm currently in my third year of Bachelor of Computer
+                Applications (TYBCA) in Gujarat. Over the past couple of years,
+                I moved from basic HTML/CSS pages to designing complete backend
+                APIs, role-based dashboards, and database schemas in MongoDB and
+                MySQL.
+              </p>
+              <p>
+                Most of my time goes into building practical projects
+                end-to-end—figuring out things like HttpOnly cookie
+                authentication with refresh token rotation, Markdown lesson
+                rendering, and clean MVC folder structures. Right now, I'm
+                looking for a software development internship or entry-level
+                full-stack role in Surat or remotely.
+              </p>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-value">9.18</span>
+                <span class="stat-label">Latest Semester CGPA</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">3+</span>
+                <span class="stat-label">Full-Stack Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">MERN</span>
+                <span class="stat-label">Primary Stack</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Education</h2>
+          <div class="edu-list">
+            <article class="edu-card">
+              <div class="edu-header">
+                <div>
+                  <h3>Bachelor of Computer Applications (BCA)</h3>
+                  <p class="edu-place">Final Year (TYBCA) · Gujarat, India</p>
+                </div>
+                <span class="badge">Pursuing</span>
+              </div>
+              <p class="edu-desc">
+                Focused on web development, database management systems, data
+                structures, and software engineering. Consistent academic growth
+                across semesters:
+                <strong>8.27 → 8.73 → 8.82 → 9.18 CGPA</strong>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML5 &amp; Semantic Markup</li>
+                <li>CSS3 (Flexbox, Grid, Responsive)</li>
+                <li>JavaScript (ES6+, Async/Await)</li>
+                <li>React.js &amp; Redux Toolkit</li>
+                <li>Next.js 16 (App Router)</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <ul>
+                <li>Node.js &amp; Express.js</li>
+                <li>PHP &amp; Laravel</li>
+                <li>REST API Design (MVC)</li>
+                <li>JWT &amp; HttpOnly Cookie Auth</li>
+                <li>Inertia.js</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Databases</h3>
+              <ul>
+                <li>MongoDB &amp; Mongoose</li>
+                <li>MySQL &amp; Relational Design</li>
+                <li>Schema Validation &amp; Aggregations</li>
+                <li>ER Modeling (Moon Modeler)</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Tools &amp; Workflow</h3>
+              <ul>
+                <li>Git &amp; GitHub CLI</li>
+                <li>VS Code &amp; Postman</li>
+                <li>MySQL Workbench</li>
+                <li>Vercel &amp; Render Basics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-top">
+                <h3>LearnSpace LMS</h3>
+                <span class="tag">MERN Stack</span>
+              </div>
+              <p>
+                A full-stack Learning Management System with separate Student,
+                Company, and Admin dashboards. Features Markdown lessons,
+                CSV-imported quizzes, capstone project submissions, and
+                QR-verified PDF certificates.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/rishabhmaurya-dev/LearnSpace-project"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub Repo →</a
+                >
+                <a
+                  href="https://learnspace-kappa.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo →</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h3>Scrap Mobile Detector</h3>
+                <span class="tag">React · Gemini Vision</span>
+              </div>
+              <p>
+                Web app that identifies used/scrap phone models using dual
+                front-and-back photo uploads powered by the Gemini Vision API,
+                along with IMEI lookup and manual device selection fallback.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/rishabhmaurya-dev"
+                  target="_blank"
+                  rel="noopener"
+                  >View on GitHub →</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h3>JS Coding Practice App</h3>
+                <span class="tag">JavaScript · UI</span>
+              </div>
+              <p>
+                An interactive browser-based JavaScript practice tool with topic
+                dropdowns, short concept notes, an embedded code editor, and
+                simulated terminal output for quick hands-on revision.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/rishabhmaurya-dev"
+                  target="_blank"
+                  rel="noopener"
+                  >View on GitHub →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p>
+                Looking for an intern or junior full-stack developer, or just
+                want to talk about a project? Feel free to reach out.
+              </p>
+              <ul class="contact-list">
+                <li><strong>Location:</strong> Surat, Gujarat, India</li>
+                <li>
+                  <strong>Email:</strong>
+                  <a href="mailto:mauryarishabh8200@gmail.com"
+                    >mauryarishabh8200@gmail.com</a
+                  >
+                </li>
+                <li>
+                  <strong>GitHub:</strong>
+                  <a
+                    href="https://github.com/rishabhmaurya-dev"
+                    target="_blank"
+                    rel="noopener"
+                    >github.com/rishabhmaurya-dev</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2026 Rishabh Maurya. Built with HTML5 &amp; CSS3.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
